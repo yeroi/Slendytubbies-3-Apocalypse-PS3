@@ -1,4 +1,4 @@
-﻿Shader "FurFX/3.0/FurFX 20 Layer" {
+Shader "FurFX/3.0/FurFX 20 Layer" {
 	Properties {
 		_Color ("Color (RGB)", Vector) = (1,1,1,1)
 		_SpecColor ("Specular Material Color (RGB)", Vector) = (1,1,1,1)

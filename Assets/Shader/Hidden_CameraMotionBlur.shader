@@ -1,4 +1,4 @@
-﻿Shader "Hidden/CameraMotionBlur" {
+Shader "Hidden/CameraMotionBlur" {
 	Properties {
 		_MainTex ("-", 2D) = "" {}
 		_NoiseTex ("-", 2D) = "grey" {}

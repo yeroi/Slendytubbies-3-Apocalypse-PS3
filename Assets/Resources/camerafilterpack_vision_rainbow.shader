@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/Vision_Rainbow" {
+Shader "CameraFilterPack/Vision_Rainbow" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_TimeX ("Time", Range(0, 1)) = 1

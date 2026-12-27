@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/Gradients_Hue" {
+Shader "CameraFilterPack/Gradients_Hue" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_TimeX ("Time", Range(0, 1)) = 1

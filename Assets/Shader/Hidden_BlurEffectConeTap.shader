@@ -1,4 +1,4 @@
-﻿Shader "Hidden/BlurEffectConeTap" {
+Shader "Hidden/BlurEffectConeTap" {
 	Properties {
 		_MainTex ("", any) = "" {}
 	}

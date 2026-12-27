@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/AAA_Super_Computer" {
+Shader "CameraFilterPack/AAA_Super_Computer" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_TimeX ("Time", Range(0, 1)) = 1

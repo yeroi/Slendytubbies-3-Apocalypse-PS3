@@ -1,0 +1,239 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 105fa291e7fd1a1a750b64441447bdc1, type: 3}
+  m_Name: MonoBehaviour_11
+  m_EditorClassIdentifier: 
+  ID: 0
+  isEditing: 0
+  title: Inventory
+  slotSize: {x: 9, y: 16}
+  sizeType: 1
+  positionType: 2
+  slotSpacing: 0
+  lineID: -1
+  font: {fileID: 0}
+  fontScaleFactor: 4
+  fontColor: {r: 1, g: 1, b: 1, a: 1}
+  fontHighlightColor: {r: 1, g: 1, b: 1, a: 1}
+  highlightTexture: {fileID: 2800000, guid: 1bc63e95a61e36c44bc3493f0aac4117, type: 3}
+  isVisible: 1
+  isClickable: 1
+  orientation: 0
+  gridWidth: 3
+  backgroundTexture: {fileID: 0}
+  hoverSound: {fileID: 0}
+  clickSound: {fileID: 0}
+  relativeRect:
+    serializedVersion: 2
+    x: 29.164026
+    y: 147.72037
+    width: 207
+    height: 51.75
+  relativePosition: {x: 11.2, y: 66}
+  numSlots: 4
+  textEffects: 0
+  inventoryBoxType: 0
+  limitSlots: 1
+  maxSlots: 4
+  limitToCategory: 0
+  categoryID: -1
+  items:
+  - count: 1
+    tex: {fileID: 2800000, guid: 37cc35ac5443c7d46b0bb1f83f0dc24a, type: 3}
+    activeTex: {fileID: 2800000, guid: 4bb0e19f54bda2b40a07e54f814521de, type: 3}
+    carryOnStart: 0
+    canCarryMultiple: 0
+    useSeparateSlots: 0
+    label: Toolbox
+    altLabel: 
+    id: 0
+    lineID: 736
+    useIconID: 0
+    binID: -1
+    isEditing: 0
+    recipeSlot: -1
+    useActionList: {fileID: 0}
+    lookActionList: {fileID: 0}
+    interactions: []
+    combineActionList: []
+    unhandledActionList: {fileID: 0}
+    unhandledCombineActionList: {fileID: 0}
+    combineID: 
+  - count: 1
+    tex: {fileID: 2800000, guid: 12947c33b4dd6df428e767d47ba70010, type: 3}
+    activeTex: {fileID: 2800000, guid: a443c4c9faf0f6e419f3eb6461b167cd, type: 3}
+    carryOnStart: 0
+    canCarryMultiple: 0
+    useSeparateSlots: 0
+    label: Custard
+    altLabel: 
+    id: 1
+    lineID: 737
+    useIconID: 0
+    binID: -1
+    isEditing: 0
+    recipeSlot: -1
+    useActionList: {fileID: 0}
+    lookActionList: {fileID: 0}
+    interactions: []
+    combineActionList: []
+    unhandledActionList: {fileID: 0}
+    unhandledCombineActionList: {fileID: 0}
+    combineID: 
+  - count: 1
+    tex: {fileID: 2800000, guid: dcf9526440c04d54fac7a8bde3cda94b, type: 3}
+    activeTex: {fileID: 2800000, guid: f7d0820fea7d4334396770fbd42093db, type: 3}
+    carryOnStart: 0
+    canCarryMultiple: 0
+    useSeparateSlots: 0
+    label: Camera
+    altLabel: 
+    id: 2
+    lineID: 738
+    useIconID: 0
+    binID: -1
+    isEditing: 0
+    recipeSlot: -1
+    useActionList: {fileID: 0}
+    lookActionList: {fileID: 0}
+    interactions: []
+    combineActionList: []
+    unhandledActionList: {fileID: 0}
+    unhandledCombineActionList: {fileID: 0}
+    combineID: 
+  - count: 1
+    tex: {fileID: 2800000, guid: 4afe1b359523c344a9a9ca81230be5c3, type: 3}
+    activeTex: {fileID: 2800000, guid: 3b26099ef67204446a866cdcef427017, type: 3}
+    carryOnStart: 0
+    canCarryMultiple: 0
+    useSeparateSlots: 0
+    label: Pipe
+    altLabel: 
+    id: 3
+    lineID: 739
+    useIconID: 0
+    binID: -1
+    isEditing: 0
+    recipeSlot: -1
+    useActionList: {fileID: 0}
+    lookActionList: {fileID: 0}
+    interactions: []
+    combineActionList: []
+    unhandledActionList: {fileID: 0}
+    unhandledCombineActionList: {fileID: 0}
+    combineID: 
+  - count: 1
+    tex: {fileID: 2800000, guid: 2ca96835ac4ef144da41843c18730660, type: 3}
+    activeTex: {fileID: 2800000, guid: 3206dda624ab17e48857dee5331d7d4d, type: 3}
+    carryOnStart: 0
+    canCarryMultiple: 0
+    useSeparateSlots: 0
+    label: Rock
+    altLabel: Rock
+    id: 4
+    lineID: 740
+    useIconID: 0
+    binID: -1
+    isEditing: 0
+    recipeSlot: -1
+    useActionList: {fileID: 0}
+    lookActionList: {fileID: 0}
+    interactions: []
+    combineActionList: []
+    unhandledActionList: {fileID: 0}
+    unhandledCombineActionList: {fileID: 0}
+    combineID: 
+  - count: 1
+    tex: {fileID: 2800000, guid: 9e95b7880c37a5f429b6fdce1a1e7cd4, type: 3}
+    activeTex: {fileID: 2800000, guid: 6de58f67436a8904087b5cedfeb6e766, type: 3}
+    carryOnStart: 0
+    canCarryMultiple: 0
+    useSeparateSlots: 0
+    label: Key Card
+    altLabel: 
+    id: 5
+    lineID: 741
+    useIconID: 0
+    binID: -1
+    isEditing: 0
+    recipeSlot: -1
+    useActionList: {fileID: 0}
+    lookActionList: {fileID: 0}
+    interactions: []
+    combineActionList: []
+    unhandledActionList: {fileID: 0}
+    unhandledCombineActionList: {fileID: 0}
+    combineID: 
+  - count: 1
+    tex: {fileID: 2800000, guid: e6f7a895687e85f4597e97e5574c3710, type: 3}
+    activeTex: {fileID: 2800000, guid: 4e186e254bd6f18418bfbcb44ffaceb4, type: 3}
+    carryOnStart: 0
+    canCarryMultiple: 0
+    useSeparateSlots: 0
+    label: Pick
+    altLabel: 
+    id: 6
+    lineID: 0
+    useIconID: 0
+    binID: -1
+    isEditing: 0
+    recipeSlot: -1
+    useActionList: {fileID: 0}
+    lookActionList: {fileID: 0}
+    interactions: []
+    combineActionList: []
+    unhandledActionList: {fileID: 0}
+    unhandledCombineActionList: {fileID: 0}
+    combineID: 
+  - count: 1
+    tex: {fileID: 2800000, guid: d6cfa078325077c4189453385c190dc1, type: 3}
+    activeTex: {fileID: 2800000, guid: 43e4ba2736109c347a40d492aa6fdc57, type: 3}
+    carryOnStart: 0
+    canCarryMultiple: 0
+    useSeparateSlots: 0
+    label: Knife
+    altLabel: 
+    id: 7
+    lineID: 1
+    useIconID: 0
+    binID: -1
+    isEditing: 1
+    recipeSlot: -1
+    useActionList: {fileID: 0}
+    lookActionList: {fileID: 0}
+    interactions: []
+    combineActionList: []
+    unhandledActionList: {fileID: 0}
+    unhandledCombineActionList: {fileID: 0}
+    combineID: 
+  - count: 1
+    tex: {fileID: 2800000, guid: 9f6095fa1db495c4788c770c1a3f1380, type: 3}
+    activeTex: {fileID: 2800000, guid: 6f70b1ae664db924c96604d5b08cb449, type: 3}
+    carryOnStart: 0
+    canCarryMultiple: 0
+    useSeparateSlots: 0
+    label: Knife and Pick
+    altLabel: 
+    id: 8
+    lineID: 2
+    useIconID: 0
+    binID: -1
+    isEditing: 0
+    recipeSlot: -1
+    useActionList: {fileID: 0}
+    lookActionList: {fileID: 0}
+    interactions: []
+    combineActionList: []
+    unhandledActionList: {fileID: 0}
+    unhandledCombineActionList: {fileID: 0}
+    combineID: 
+  selectItemsAfterTaking: 1
+  displayType: 1

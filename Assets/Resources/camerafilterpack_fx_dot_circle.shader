@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/FX_Dot_Circle" {
+Shader "CameraFilterPack/FX_Dot_Circle" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_TimeX ("Time", Range(0, 1)) = 1

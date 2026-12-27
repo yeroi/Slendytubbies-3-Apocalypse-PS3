@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed9d07000eecdaae631343d73b00517d, type: 3}
+  m_Name: MonoBehaviour_83
+  m_EditorClassIdentifier: 
+  ID: 3
+  isEditing: 1
+  title: Controls
+  slotSize: {x: 23.47826, y: 11.748793}
+  sizeType: 0
+  positionType: 0
+  slotSpacing: 0
+  lineID: 785
+  font: {fileID: 12800000, guid: a9de0c1fc300ea7478855689d9a1d72f, type: 3}
+  fontScaleFactor: 5
+  fontColor: {r: 1, g: 1, b: 1, a: 1}
+  fontHighlightColor: {r: 1, g: 1, b: 1, a: 1}
+  highlightTexture: {fileID: 0}
+  isVisible: 1
+  isClickable: 0
+  orientation: 1
+  gridWidth: 3
+  backgroundTexture: {fileID: 0}
+  hoverSound: {fileID: 0}
+  clickSound: {fileID: 0}
+  relativeRect:
+    serializedVersion: 2
+    x: 2.875
+    y: 2.875
+    width: 135
+    height: 38
+  relativePosition: {x: 0, y: 0}
+  numSlots: 1
+  label: Combat Controls
+  anchor: 4
+  textEffects: 0
+  labelType: 0
+  variableID: 0
+  variableNumber: 0
+  useCharacterColour: 0
+  autoAdjustHeight: 1

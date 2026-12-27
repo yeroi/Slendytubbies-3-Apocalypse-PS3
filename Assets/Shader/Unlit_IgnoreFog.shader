@@ -1,4 +1,4 @@
-﻿Shader "Unlit/IgnoreFog" {
+Shader "Unlit/IgnoreFog" {
 	Properties {
 		_MainTex ("Texture", 2D) = "white" {}
 	}

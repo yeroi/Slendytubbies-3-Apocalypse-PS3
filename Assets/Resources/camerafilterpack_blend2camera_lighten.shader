@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/Blend2Camera_Lighten" {
+Shader "CameraFilterPack/Blend2Camera_Lighten" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_MainTex2 ("Base (RGB)", 2D) = "white" {}

@@ -1,4 +1,4 @@
-﻿Shader "Custom/Metal" {
+Shader "Custom/Metal" {
 	Properties {
 		_MainTex ("MainTex", 2D) = "white" {}
 		_Cubemap ("Cubemap", Cube) = "_Skybox" {}

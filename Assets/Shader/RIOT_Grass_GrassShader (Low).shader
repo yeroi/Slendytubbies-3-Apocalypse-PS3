@@ -1,4 +1,4 @@
-﻿Shader "RIOT/Grass/GrassShader (Low)" {
+Shader "RIOT/Grass/GrassShader (Low)" {
 	Properties {
 		[Header(Textures)] _MainTex ("Fur Texture (RGB)", 2D) = "white" {}
 		[NoScaleOffset] _DirtTex ("Dirt Texture (RGB)", 2D) = "white" {}

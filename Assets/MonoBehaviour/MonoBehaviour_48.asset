@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a9760d59c048eae59fb41ca6963495b7, type: 3}
+  m_Name: MonoBehaviour_48
+  m_EditorClassIdentifier: 
+  isEditing: 0
+  isLocked: 0
+  id: 0
+  title: Options
+  manualSize: {x: 37, y: 28.444445}
+  positionType: 0
+  manualPosition: {x: 50, y: 50}
+  alignment: 0
+  toggleKey: 
+  ignoreMouseClicks: 0
+  pauseWhenEnabled: 1
+  enabledOnStart: 0
+  actionListOnTurnOn: {fileID: 0}
+  actionListOnTurnOff: {fileID: 0}
+  backgroundTexture: {fileID: 0}
+  sliderTexture: {fileID: 0}
+  visibleElements:
+  - {fileID: 11400000, guid: a6b6af2efb5a01c47a25fb83b8958828, type: 2}
+  - {fileID: 11400000, guid: 3c8d0a71ca848354faf6e12f476ff1ef, type: 2}
+  - {fileID: 11400000, guid: 27d519c0957be9348a70a4172c5c1cb3, type: 2}
+  - {fileID: 11400000, guid: 3e65c94a63510d14da64ba95287e7358, type: 2}
+  transitionProgress: 0
+  appearType: 0
+  speechMenuType: 0
+  selected_element: {fileID: 0}
+  selected_slot: 0
+  elements:
+  - {fileID: 11400000, guid: a6b6af2efb5a01c47a25fb83b8958828, type: 2}
+  - {fileID: 11400000, guid: b43d2b690215306419e56b4968b889f3, type: 2}
+  - {fileID: 11400000, guid: 3c8d0a71ca848354faf6e12f476ff1ef, type: 2}
+  - {fileID: 11400000, guid: 27d519c0957be9348a70a4172c5c1cb3, type: 2}
+  - {fileID: 11400000, guid: 26c72e95444675f478c03b7b9a459586, type: 2}
+  - {fileID: 11400000, guid: cc0398e821a1be74080e349282503ffe, type: 2}
+  - {fileID: 11400000, guid: 3e65c94a63510d14da64ba95287e7358, type: 2}
+  biggestElementSize: {x: 209.875, y: 89.125}
+  spacing: 0.5
+  sizeType: 0
+  orientation: 1
+  rect:
+    serializedVersion: 2
+    x: 181.125
+    y: 115.71875
+    width: 212.75
+    height: 92
+  transitionType: 0
+  panDirection: 0
+  panMovement: 0
+  panDistance: 0.5
+  fadeSpeed: 0.5
+  zoomAnchor: 4
+  zoomElements: 0

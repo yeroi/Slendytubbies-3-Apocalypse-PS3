@@ -1,7 +1,7 @@
-# Historial de cambios
+# Changelog
 
 ## 1.0.0 · 2026-12-27
 
-- Edición Apocalypse separada de la campaña con menú y cooperativo LAN mediante SELECT o F8.
-- La sincronización de escenas y secuencias sigue en pruebas.
-- Iconos de DualShock 3 en las indicaciones del mando.
+- Standalone Apocalypse edition with experimental LAN co-op. Scene transitions and cutscenes are still being tested.
+- Added DualShock 3 prompts.
+- First Windows x64 and PlayStation 3 release.

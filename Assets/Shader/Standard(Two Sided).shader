@@ -1,4 +1,4 @@
-﻿Shader "Standard(Two Sided)" {
+Shader "Standard(Two Sided)" {
 	Properties {
 		_Color ("Color", Vector) = (1,1,1,1)
 		_MainTex ("Albedo", 2D) = "white" {}

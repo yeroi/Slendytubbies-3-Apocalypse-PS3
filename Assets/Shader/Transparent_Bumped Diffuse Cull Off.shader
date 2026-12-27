@@ -1,4 +1,4 @@
-﻿Shader "Transparent/Bumped Diffuse Cull Off" {
+Shader "Transparent/Bumped Diffuse Cull Off" {
 	Properties {
 		_Color ("Main Color", Vector) = (1,1,1,1)
 		_MainTex ("Base (RGB) Trans (A)", 2D) = "white" {}

@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/Colors_Brightness" {
+Shader "CameraFilterPack/Colors_Brightness" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_Val ("Value", Float) = 1

@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/Vision_AuraDistortion" {
+Shader "CameraFilterPack/Vision_AuraDistortion" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_TimeX ("Time", Range(0, 1)) = 1

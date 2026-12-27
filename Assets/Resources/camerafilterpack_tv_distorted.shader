@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/TV_Distorted" {
+Shader "CameraFilterPack/TV_Distorted" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_TimeX ("Time", Range(0, 1)) = 1

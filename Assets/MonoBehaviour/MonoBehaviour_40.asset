@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a9760d59c048eae59fb41ca6963495b7, type: 3}
+  m_Name: MonoBehaviour_40
+  m_EditorClassIdentifier: 
+  isEditing: 0
+  isLocked: 0
+  id: 2
+  title: Load
+  manualSize: {x: 31, y: 13.555555}
+  positionType: 0
+  manualPosition: {x: 50, y: 50}
+  alignment: 0
+  toggleKey: 
+  ignoreMouseClicks: 0
+  pauseWhenEnabled: 1
+  enabledOnStart: 0
+  actionListOnTurnOn: {fileID: 0}
+  actionListOnTurnOff: {fileID: 0}
+  backgroundTexture: {fileID: 2800000, guid: 8c39935f5a44e214cb986ffcefc43860, type: 3}
+  sliderTexture: {fileID: 0}
+  visibleElements:
+  - {fileID: 11400000, guid: 2ee63d702ec6394439f76e65b0129d15, type: 2}
+  - {fileID: 11400000, guid: ed821b93e82ca59498d0574e7966ce29, type: 2}
+  - {fileID: 11400000, guid: 1b9be7d148e05534fbc68c31ea40d295, type: 2}
+  transitionProgress: 0
+  appearType: 0
+  speechMenuType: 0
+  selected_element: {fileID: 0}
+  selected_slot: 0
+  elements:
+  - {fileID: 11400000, guid: 2ee63d702ec6394439f76e65b0129d15, type: 2}
+  - {fileID: 11400000, guid: ed821b93e82ca59498d0574e7966ce29, type: 2}
+  - {fileID: 11400000, guid: 1b9be7d148e05534fbc68c31ea40d295, type: 2}
+  biggestElementSize: {x: 175.375, y: 40.96875}
+  spacing: 0.5
+  sizeType: 0
+  orientation: 1
+  rect:
+    serializedVersion: 2
+    x: 198.375
+    y: 139.79688
+    width: 178.25
+    height: 43.84375
+  transitionType: 0
+  panDirection: 0
+  panMovement: 0
+  panDistance: 0.5
+  fadeSpeed: 0.5
+  zoomAnchor: 4
+  zoomElements: 0

@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/Pixelisation_Dot" {
+Shader "CameraFilterPack/Pixelisation_Dot" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_TimeX ("Time", Range(0, 1)) = 1

@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/Colors_HUE_Rotate" {
+Shader "CameraFilterPack/Colors_HUE_Rotate" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_TimeX ("Time", Range(0, 1)) = 1

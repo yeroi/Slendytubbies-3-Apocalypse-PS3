@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/TV_Vcr" {
+Shader "CameraFilterPack/TV_Vcr" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_TimeX ("Time", Range(0, 1)) = 1

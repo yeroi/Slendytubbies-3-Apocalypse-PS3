@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ea80db918efdfee2125d15d3202b0b02, type: 3}
+  m_Name: MonoBehaviour_66
+  m_EditorClassIdentifier: 
+  ID: 0
+  isEditing: 1
+  title: Button
+  slotSize: {x: 76, y: 15}
+  sizeType: 1
+  positionType: 2
+  slotSpacing: 0
+  lineID: 464
+  font: {fileID: 12800000, guid: a9de0c1fc300ea7478855689d9a1d72f, type: 3}
+  fontScaleFactor: 4
+  fontColor: {r: 1, g: 1, b: 1, a: 1}
+  fontHighlightColor: {r: 1, g: 1, b: 1, a: 1}
+  highlightTexture: {fileID: 0}
+  isVisible: 1
+  isClickable: 1
+  orientation: 1
+  gridWidth: 3
+  backgroundTexture: {fileID: 0}
+  hoverSound: {fileID: 0}
+  clickSound: {fileID: 0}
+  relativeRect:
+    serializedVersion: 2
+    x: 74.75
+    y: 0
+    width: 437
+    height: 48.515625
+  relativePosition: {x: 13, y: 0}
+  numSlots: 1
+  label: Move up/down and left/right to lockpick
+  hotspotLabel: 
+  hotspotLabelID: -1
+  anchor: 4
+  textEffects: 3
+  buttonClickType: 3
+  simulateInput: 0
+  simulateValue: 1
+  doFade: 0
+  switchMenuTitle: 
+  inventoryBoxTitle: 
+  shiftInventory: 0
+  shiftAmount: 1
+  loopJournal: 0
+  actionList: {fileID: 0}
+  inputAxis: 
+  clickTexture: {fileID: 0}
+  onlyShowWhenEffective: 0
+  allowContinuousClick: 0

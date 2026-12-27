@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/Color_BrightContrastSaturation" {
+Shader "CameraFilterPack/Color_BrightContrastSaturation" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_TimeX ("Time", Range(0, 1)) = 1

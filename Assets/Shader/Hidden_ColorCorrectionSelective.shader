@@ -1,4 +1,4 @@
-﻿Shader "Hidden/ColorCorrectionSelective" {
+Shader "Hidden/ColorCorrectionSelective" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "" {}
 	}

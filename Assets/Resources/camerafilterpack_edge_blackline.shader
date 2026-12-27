@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/Edge_BlackLine" {
+Shader "CameraFilterPack/Edge_BlackLine" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_TimeX ("Time", Range(0, 1)) = 1

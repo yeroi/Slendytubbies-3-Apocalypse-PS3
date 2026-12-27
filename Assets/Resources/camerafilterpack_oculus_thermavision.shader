@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/Oculus_ThermaVision" {
+Shader "CameraFilterPack/Oculus_ThermaVision" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_TimeX ("Time", Range(0, 1)) = 1

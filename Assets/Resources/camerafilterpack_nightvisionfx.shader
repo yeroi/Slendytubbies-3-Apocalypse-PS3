@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/NightVisionFX" {
+Shader "CameraFilterPack/NightVisionFX" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 	}

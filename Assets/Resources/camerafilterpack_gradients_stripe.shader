@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/Gradients_Stripe" {
+Shader "CameraFilterPack/Gradients_Stripe" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_TimeX ("Time", Range(0, 1)) = 1

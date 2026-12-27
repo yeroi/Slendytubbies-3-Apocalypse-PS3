@@ -1,4 +1,4 @@
-﻿Shader "Custom/VertexBlend_Water" {
+Shader "Custom/VertexBlend_Water" {
 	Properties {
 		_Color ("Color", Vector) = (0.5,0.5,0.5,1)
 		_MainTex ("MainTex", 2D) = "white" {}

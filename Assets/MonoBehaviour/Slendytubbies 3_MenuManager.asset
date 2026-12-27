@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36a67595be802e3ed8d21fa0b4e0c11e, type: 3}
+  m_Name: Slendytubbies 3_MenuManager
+  m_EditorClassIdentifier:
+  menus:
+  - {fileID: 11400000, guid: 5824052501ba1fa4a91ac78142d37692, type: 2}
+  - {fileID: 11400000, guid: 8976acec2c80723458d507a602aeca50, type: 2}
+  - {fileID: 11400000, guid: e508c3cee59cd9a47ae731cccbeecd1c, type: 2}
+  - {fileID: 11400000, guid: 7c7b886624cf5c24989d36c0dbeb2829, type: 2}
+  - {fileID: 11400000, guid: 39c43e7f50b8d3f4e94ce47a18388f75, type: 2}
+  - {fileID: 11400000, guid: 0fb5920cc0282864481e45118bb086fd, type: 2}
+  - {fileID: 11400000, guid: 85abee42631d02f46913696390751f6e, type: 2}
+  - {fileID: 11400000, guid: c037f1c86286c2042b6f1a5fc171fdde, type: 2}
+  - {fileID: 11400000, guid: 7300423c8ea2d264ba3e3f9aac2814e2, type: 2}
+  - {fileID: 11400000, guid: b24b4c7292172b140bc527d1cc7f9cad, type: 2}
+  - {fileID: 11400000, guid: 89a478ce152808447ab5b94499425f37, type: 2}
+  - {fileID: 11400000, guid: 40554d00e688723418cfeae002b464b5, type: 2}
+  - {fileID: 11400000, guid: be6bbba1b2b680c4eb4eca8ad0c5228a, type: 2}
+  - {fileID: 11400000, guid: a045834ade2dfb04b97eb97391d8c309, type: 2}
+  - {fileID: 11400000, guid: 0b7a56c24e2bfa74283973a611f9399e, type: 2}
+  - {fileID: 11400000, guid: 54d6ac21b1d5ee141ab4bda461148838, type: 2}
+  - {fileID: 11400000, guid: f67a9e2bb368faf4b9bc7bf35c27415b, type: 2}
+  - {fileID: 11400000, guid: 0f0338ce12dacb94d8af3087011cde2f, type: 2}
+  - {fileID: 11400000, guid: abe1860ea6d8c97469d7ccc7712caec3, type: 2}
+  drawOutlines: 1
+  drawInEditor: 1
+  globalDepth: 0
+  pauseTexture: {fileID: 2800000, guid: 8c39935f5a44e214cb986ffcefc43860, type: 3}

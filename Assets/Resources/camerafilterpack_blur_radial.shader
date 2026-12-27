@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/Blur_Radial" {
+Shader "CameraFilterPack/Blur_Radial" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_TimeX ("Time", Range(0, 1)) = 1

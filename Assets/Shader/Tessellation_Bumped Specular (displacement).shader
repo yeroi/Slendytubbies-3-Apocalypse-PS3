@@ -1,4 +1,4 @@
-﻿Shader "Tessellation/Bumped Specular (displacement)" {
+Shader "Tessellation/Bumped Specular (displacement)" {
 	Properties {
 		_Color ("Main Color", Vector) = (1,1,1,1)
 		_SpecColor ("Specular Color", Vector) = (0.5,0.5,0.5,1)

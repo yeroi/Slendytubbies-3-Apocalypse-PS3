@@ -1,0 +1,8 @@
+namespace AC
+{
+	public enum ConversationDisplayType
+	{
+		TextOnly = 0,
+		IconOnly = 1
+	}
+}

@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/Distortion_Lens" {
+Shader "CameraFilterPack/Distortion_Lens" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_TimeX ("Time", Range(0, 1)) = 1

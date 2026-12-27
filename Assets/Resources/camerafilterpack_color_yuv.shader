@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/Color_YUV" {
+Shader "CameraFilterPack/Color_YUV" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 	}

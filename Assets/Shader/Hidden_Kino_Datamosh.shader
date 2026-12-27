@@ -1,4 +1,4 @@
-﻿Shader "Hidden/Kino/Datamosh" {
+Shader "Hidden/Kino/Datamosh" {
 	Properties {
 		_MainTex ("", 2D) = "" {}
 		_WorkTex ("", 2D) = "" {}

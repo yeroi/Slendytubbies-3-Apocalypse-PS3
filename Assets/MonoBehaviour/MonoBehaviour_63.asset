@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a9760d59c048eae59fb41ca6963495b7, type: 3}
+  m_Name: MonoBehaviour_63
+  m_EditorClassIdentifier: 
+  isEditing: 1
+  isLocked: 0
+  id: 17
+  title: MoveUp
+  manualSize: {x: 100, y: 24}
+  positionType: 2
+  manualPosition: {x: 50, y: 0}
+  alignment: 4
+  toggleKey: 
+  ignoreMouseClicks: 0
+  pauseWhenEnabled: 0
+  enabledOnStart: 0
+  actionListOnTurnOn: {fileID: 0}
+  actionListOnTurnOff: {fileID: 0}
+  backgroundTexture: {fileID: 0}
+  sliderTexture: {fileID: 0}
+  visibleElements:
+  - {fileID: 11400000, guid: 44e6fab7119c1c040afcd18e5ff0304e, type: 2}
+  transitionProgress: 0
+  appearType: 0
+  speechMenuType: 0
+  selected_element: {fileID: 0}
+  selected_slot: 0
+  elements:
+  - {fileID: 11400000, guid: 44e6fab7119c1c040afcd18e5ff0304e, type: 2}
+  biggestElementSize: {x: 0, y: 0}
+  spacing: 0.5
+  sizeType: 1
+  orientation: 1
+  rect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 575
+    height: 77.625
+  transitionType: 0
+  panDirection: 0
+  panMovement: 0
+  panDistance: 0.5
+  fadeSpeed: 0.5
+  zoomAnchor: 4
+  zoomElements: 0

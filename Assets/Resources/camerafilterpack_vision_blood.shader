@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/Vision_Blood" {
+Shader "CameraFilterPack/Vision_Blood" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_TimeX ("Time", Range(0, 1)) = 1

@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/Drawing_NewCellShading" {
+Shader "CameraFilterPack/Drawing_NewCellShading" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_TimeX ("Time", Range(0, 1)) = 1

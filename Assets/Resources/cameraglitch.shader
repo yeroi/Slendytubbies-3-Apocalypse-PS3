@@ -1,4 +1,4 @@
-﻿Shader "Image Effects/Camera Glitch" {
+Shader "Image Effects/Camera Glitch" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_GlitchTex ("Glitch Texture", 2D) = "white" {}

@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/Drawing_Lines" {
+Shader "CameraFilterPack/Drawing_Lines" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_TimeX ("Time", Range(0, 1)) = 1

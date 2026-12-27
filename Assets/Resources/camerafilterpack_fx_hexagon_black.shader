@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/FX_Hexagon_Black" {
+Shader "CameraFilterPack/FX_Hexagon_Black" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_TimeX ("Time", Range(0, 1)) = 1

@@ -1,4 +1,4 @@
-﻿Shader "Hidden/ColorCorrectionCurvesSimple" {
+Shader "Hidden/ColorCorrectionCurvesSimple" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "" {}
 		_RgbTex ("_RgbTex (RGB)", 2D) = "" {}

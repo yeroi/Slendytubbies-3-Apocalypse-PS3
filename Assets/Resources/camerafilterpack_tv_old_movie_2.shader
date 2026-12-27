@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/TV_Old_Movie_2" {
+Shader "CameraFilterPack/TV_Old_Movie_2" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_TimeX ("Time", Range(0, 1)) = 1

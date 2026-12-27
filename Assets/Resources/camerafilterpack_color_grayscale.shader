@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/Color_GrayScale" {
+Shader "CameraFilterPack/Color_GrayScale" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_TimeX ("Time", Range(0, 1)) = 1

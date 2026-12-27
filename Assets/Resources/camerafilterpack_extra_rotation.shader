@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/EXTRA_Rotation" {
+Shader "CameraFilterPack/EXTRA_Rotation" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_TimeX ("Time", Range(0, 1)) = 1

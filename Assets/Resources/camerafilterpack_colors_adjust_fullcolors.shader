@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/Colors_Adjust_FullColors" {
+Shader "CameraFilterPack/Colors_Adjust_FullColors" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_TimeX ("Time", Range(0, 1)) = 1

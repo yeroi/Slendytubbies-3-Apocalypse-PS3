@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/Colors_HSV" {
+Shader "CameraFilterPack/Colors_HSV" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_HueShift ("HueShift", Range(0, 360)) = 0

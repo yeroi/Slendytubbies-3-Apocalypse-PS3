@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/OldFilm_Cutting2" {
+Shader "CameraFilterPack/OldFilm_Cutting2" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_MainTex2 ("Base (RGB)", 2D) = "white" {}

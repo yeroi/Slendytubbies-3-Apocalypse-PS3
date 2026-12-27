@@ -1,0 +1,24 @@
+fileFormatVersion: 2
+guid: 4fa1fefd3b191ea4a9f6153bd19a6152
+timeCreated: 1797762959
+licenseType: Free
+TrueTypeFontImporter:
+  serializedVersion: 4
+  name:
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: LD Slender
+  fontNames:
+  - LD Slender
+  fallbackFontReferences: []
+  customCharacters:
+  fontRenderingMode: 0
+  output:
+    hasEmptyFontData: 0
+  ascentCalculationMode: 1
+  userData:
+  assetBundleName:
+  assetBundleVariant:

@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/Blend2Camera_Hue" {
+Shader "CameraFilterPack/Blend2Camera_Hue" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_MainTex2 ("Base (RGB)", 2D) = "white" {}

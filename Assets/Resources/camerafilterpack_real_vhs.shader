@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/Real_VHS" {
+Shader "CameraFilterPack/Real_VHS" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		VHS ("Base (RGB)", 2D) = "white" {}

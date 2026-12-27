@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/TV_BrokenGlass2" {
+Shader "CameraFilterPack/TV_BrokenGlass2" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_MainTex2 ("Base (RGB)", 2D) = "white" {}

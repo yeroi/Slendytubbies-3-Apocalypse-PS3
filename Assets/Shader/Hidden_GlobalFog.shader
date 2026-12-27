@@ -1,4 +1,4 @@
-﻿Shader "Hidden/GlobalFog" {
+Shader "Hidden/GlobalFog" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "black" {}
 	}

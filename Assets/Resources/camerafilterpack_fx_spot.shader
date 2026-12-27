@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/FX_Spot" {
+Shader "CameraFilterPack/FX_Spot" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_TimeX ("Time", Range(0, 1)) = 1

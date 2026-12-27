@@ -1,4 +1,4 @@
-﻿Shader "UVFree/Legacy/Diffuse" {
+Shader "UVFree/Legacy/Diffuse" {
 	Properties {
 		[Toggle(_UVFREE_LOCAL)] _UVFreeLocal ("Use Local Space (instead of Global)", Float) = 0
 		[Toggle(_UVFREE_VERTEX_COLOR)] _UVFreeVertexColor ("Use Vertex Color", Float) = 0

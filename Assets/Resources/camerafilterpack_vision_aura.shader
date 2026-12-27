@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/Vision_Aura" {
+Shader "CameraFilterPack/Vision_Aura" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_TimeX ("Time", Range(0, 1)) = 1

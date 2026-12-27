@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/TV_WideScreenVertical" {
+Shader "CameraFilterPack/TV_WideScreenVertical" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_TimeX ("Time", Range(0, 1)) = 1

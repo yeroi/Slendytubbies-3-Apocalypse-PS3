@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/EyesVision_1" {
+Shader "CameraFilterPack/EyesVision_1" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_MainTex2 ("Base (RGB)", 2D) = "white" {}

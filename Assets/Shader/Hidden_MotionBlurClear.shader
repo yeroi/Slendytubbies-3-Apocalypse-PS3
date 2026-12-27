@@ -1,4 +1,4 @@
-﻿Shader "Hidden/MotionBlurClear" {
+Shader "Hidden/MotionBlurClear" {
 	Properties {
 	}
 	// Adaptación de previsualización para Unity 5.4. Conserva las propiedades importadas.

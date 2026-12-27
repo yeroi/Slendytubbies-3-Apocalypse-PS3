@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/TV_Video3D" {
+Shader "CameraFilterPack/TV_Video3D" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_TimeX ("Time", Range(0, 1)) = 1

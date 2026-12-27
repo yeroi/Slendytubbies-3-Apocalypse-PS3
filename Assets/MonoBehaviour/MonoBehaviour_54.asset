@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad46f0bdea92bb002f995af5da865d1b, type: 3}
+  m_Name: MonoBehaviour_54
+  m_EditorClassIdentifier: 
+  ID: 1
+  isEditing: 0
+  title: SpeechSlider
+  slotSize: {x: 36, y: 5}
+  sizeType: 1
+  positionType: 0
+  slotSpacing: 0
+  lineID: 752
+  font: {fileID: 12800000, guid: a9de0c1fc300ea7478855689d9a1d72f, type: 3}
+  fontScaleFactor: 2.5
+  fontColor: {r: 1, g: 1, b: 1, a: 1}
+  fontHighlightColor: {r: 1, g: 1, b: 1, a: 1}
+  highlightTexture: {fileID: 2800000, guid: 1bc63e95a61e36c44bc3493f0aac4117, type: 3}
+  isVisible: 0
+  isClickable: 1
+  orientation: 1
+  gridWidth: 3
+  backgroundTexture: {fileID: 0}
+  hoverSound: {fileID: 0}
+  clickSound: {fileID: 0}
+  relativeRect:
+    serializedVersion: 2
+    x: 2.71
+    y: 22.357498
+    width: 207
+    height: 16.171875
+  relativePosition: {x: 0, y: 0}
+  numSlots: 1
+  label: Speech volume
+  textEffects: 0
+  amount: 1
+  anchor: 3
+  sliderTexture: {fileID: 2800000, guid: e931de7b611feb447a520b20465758a6, type: 3}
+  sliderDisplayType: 0
+  sliderType: 3
+  blockSize: {x: 5, y: 5}
+  useFullWidth: 0
+  varID: 0
+  numberOfSteps: 0

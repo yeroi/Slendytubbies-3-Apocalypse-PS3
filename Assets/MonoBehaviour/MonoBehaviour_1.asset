@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a9760d59c048eae59fb41ca6963495b7, type: 3}
+  m_Name: MonoBehaviour_1
+  m_EditorClassIdentifier: 
+  isEditing: 0
+  isLocked: 0
+  id: 10
+  title: Crafting
+  manualSize: {x: 45.28576, y: 69.2}
+  positionType: 0
+  manualPosition: {x: 50, y: 50}
+  alignment: 4
+  toggleKey: 
+  ignoreMouseClicks: 0
+  pauseWhenEnabled: 0
+  enabledOnStart: 0
+  actionListOnTurnOn: {fileID: 0}
+  actionListOnTurnOff: {fileID: 0}
+  backgroundTexture: {fileID: 2800000, guid: 8c39935f5a44e214cb986ffcefc43860, type: 3}
+  sliderTexture: {fileID: 0}
+  visibleElements:
+  - {fileID: 11400000, guid: b3c6979eee7c63748a235cc294ef2622, type: 2}
+  - {fileID: 11400000, guid: ce3fb1916641b054c87d48b2ee770b94, type: 2}
+  - {fileID: 11400000, guid: 57c5a1d04c10f614b9cf7d454eb8b9d2, type: 2}
+  - {fileID: 11400000, guid: 22adf23cd557b9f44ae56274740f1d3a, type: 2}
+  - {fileID: 11400000, guid: 628a2fcf1c5da564d9347a3c77168edb, type: 2}
+  - {fileID: 11400000, guid: d56ab929eff7dde44afb401ad5a667f2, type: 2}
+  - {fileID: 11400000, guid: a7133d3b87bc29040a7bc5560a462c15, type: 2}
+  - {fileID: 11400000, guid: 44396bd20fa2fd54caf691cc011cf158, type: 2}
+  - {fileID: 11400000, guid: 0020efad1906e924ebd1f78cf5f6c921, type: 2}
+  - {fileID: 11400000, guid: e54a9e3c20a62e64399cbc94ae883985, type: 2}
+  transitionProgress: 0
+  appearType: 0
+  speechMenuType: 0
+  selected_element: {fileID: 0}
+  selected_slot: 0
+  elements:
+  - {fileID: 11400000, guid: b3c6979eee7c63748a235cc294ef2622, type: 2}
+  - {fileID: 11400000, guid: ce3fb1916641b054c87d48b2ee770b94, type: 2}
+  - {fileID: 11400000, guid: 57c5a1d04c10f614b9cf7d454eb8b9d2, type: 2}
+  - {fileID: 11400000, guid: 22adf23cd557b9f44ae56274740f1d3a, type: 2}
+  - {fileID: 11400000, guid: 628a2fcf1c5da564d9347a3c77168edb, type: 2}
+  - {fileID: 11400000, guid: d56ab929eff7dde44afb401ad5a667f2, type: 2}
+  - {fileID: 11400000, guid: a7133d3b87bc29040a7bc5560a462c15, type: 2}
+  - {fileID: 11400000, guid: 44396bd20fa2fd54caf691cc011cf158, type: 2}
+  - {fileID: 11400000, guid: 0020efad1906e924ebd1f78cf5f6c921, type: 2}
+  - {fileID: 11400000, guid: e54a9e3c20a62e64399cbc94ae883985, type: 2}
+  biggestElementSize: {x: 0, y: 0}
+  spacing: 1.35
+  sizeType: 1
+  orientation: 0
+  rect:
+    serializedVersion: 2
+    x: 157.30345
+    y: 49.80938
+    width: 260.3931
+    height: 223.81874
+  transitionType: 0
+  panDirection: 0
+  panMovement: 0
+  panDistance: 0.5
+  fadeSpeed: 0.5
+  zoomAnchor: 4
+  zoomElements: 0

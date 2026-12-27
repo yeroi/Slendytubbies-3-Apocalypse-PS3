@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/Pixelisation_OilPaintHQ" {
+Shader "CameraFilterPack/Pixelisation_OilPaintHQ" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_TimeX ("Time", Range(0, 1)) = 1

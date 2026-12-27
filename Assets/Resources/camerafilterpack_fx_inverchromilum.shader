@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/FX_InverChromiLum" {
+Shader "CameraFilterPack/FX_InverChromiLum" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_TimeX ("Time", Range(0, 1)) = 1

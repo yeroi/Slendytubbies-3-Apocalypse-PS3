@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/Drawing_Toon" {
+Shader "CameraFilterPack/Drawing_Toon" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_TimeX ("Time", Range(0, 1)) = 1

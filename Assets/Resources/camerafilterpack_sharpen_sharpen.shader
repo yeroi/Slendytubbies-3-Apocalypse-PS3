@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/Sharpen_Sharpen" {
+Shader "CameraFilterPack/Sharpen_Sharpen" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_TimeX ("Time", Range(0, 1)) = 1

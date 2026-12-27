@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/Pixel_Pixelisation" {
+Shader "CameraFilterPack/Pixel_Pixelisation" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 	}

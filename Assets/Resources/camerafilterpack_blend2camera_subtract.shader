@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/Blend2Camera_Subtract" {
+Shader "CameraFilterPack/Blend2Camera_Subtract" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_MainTex2 ("Base (RGB)", 2D) = "white" {}

@@ -1,4 +1,4 @@
-﻿Shader "CameraFilterPack/Blend2Camera_ColorBurn" {
+Shader "CameraFilterPack/Blend2Camera_ColorBurn" {
 	Properties {
 		_MainTex ("Base (RGB)", 2D) = "white" {}
 		_MainTex2 ("Base (RGB)", 2D) = "white" {}
