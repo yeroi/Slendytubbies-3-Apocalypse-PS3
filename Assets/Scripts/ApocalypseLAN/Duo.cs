@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using System.Collections.Generic;
 namespace ApocalypseLAN {
 public class Duo {
@@ -7,13 +7,14 @@ public class Duo {
     public int map,seed;
     public bool Online {get{return net!=null&&net.conectado&&running;}}
     public bool Host {get{return net!=null&&net.anfitrion;}}
-    List<string> ips=Sala.Direcciones();
+    List<string> ips=new List<string>{"127.0.0.1"};
     string host="192.168.1.1",pin="",error="";
     int index,focus,edit=-1;
     float next;
     CursorLockMode lockMode;bool saved;
     public void Show(bool on){
         if(on==open)return;
+        if(on && net==null){ips=Sala.Direcciones();index=0;}
         if(on){saved=Cursor.visible;lockMode=Cursor.lockState;focus=0;edit=-1;}
         else{Cursor.lockState=lockMode;Cursor.visible=saved;}
         open=on;

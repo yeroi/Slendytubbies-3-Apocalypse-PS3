@@ -35,148 +35,101 @@ public class MainMenu : MonoBehaviour
 
 	public string startingChapter = "DEMOLEVEL";
 
-	private bool firstTime;
+    bool showLanguageOptions, loading, queued;
+    int langIndex;
+    float repeat;
+    public static bool ChooseAgain;
 
-	private bool fadeMusic;
-
-	private float timer;
-
-	private bool showLanguageOptions;
-
-	private void Awake()
-	{
-		Time.timeScale = 1f;
-		if (!PlayerPrefs.HasKey("Language") || PlayerPrefs.GetInt("Language")<0 || PlayerPrefs.GetInt("Language")>=languages.Count)
-		{
-			LanguageOptions();
-			firstTime = true;
-			GetComponent<Splashes>().enabled = false;
-			return;
-		}
-		if (PlayerPrefs.GetInt("Language") > 1)
-		{
-			PlayerPrefs.SetInt("Language", 0);
-		}
-		languageButton.sprite = languages[PlayerPrefs.GetInt("Language")].icon;
-	}
-
-	private void Start()
-	{
-		if (PlayerPrefs.HasKey("Chapter") || PlayerPrefs.GetString("Chapter") != string.Empty)
-		{
-			continueButton.SetActive(true);
-		}
-		if (GameObject.FindWithTag("AntiCheat") == null)
-		{
-			UnityEngine.Object.DontDestroyOnLoad(((Transform)UnityEngine.Object.Instantiate(antiCheat, base.transform.position, base.transform.rotation)).gameObject);
-		}
-	}
-
-	int langIndex; bool langConfirm; float repeat;
-    private void Update()
+    void Awake()
     {
-        if(showLanguageOptions&&languages.Count>0){
-            float axis=Input.GetAxisRaw("Vertical");
-            if(Mathf.Abs(axis)<.5f)repeat=0;
-            else if(Time.unscaledTime>=repeat){langIndex=(langIndex+languages.Count+(axis<0?1:-1))%languages.Count;repeat=Time.unscaledTime+.26f;}
-            langConfirm=Input.GetKeyDown(KeyCode.Joystick1Button0);
+        Time.timeScale = 1f;
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
+        // Don't expose the demo's purchase UI, even on a previously saved profile.
+        if (MenuItems) MenuItems.SetActive(false);
+        if (zeoworksMessage) zeoworksMessage.SetActive(false);
+        if (languageButton) languageButton.gameObject.SetActive(false);
+        var splash = GetComponent<Splashes>();
+        if (splash) {
+            splash.enabled = false;
+            if (splash.splashesContent) splash.splashesContent.SetActive(false);
         }
-		if (fadeMusic)
-		{
-			music.volume -= Time.deltaTime / 4f;
-		}
-		if (zeoworksMessage.activeSelf)
-		{
-			timer += 1f * Time.deltaTime;
-			if (Input.anyKeyDown || timer > 10f)
-			{
-				zeoworksMessage.SetActive(false);
-				MenuItems.SetActive(true);
-				firstTime = false;
-				GetComponent<Splashes>().enabled = true;
-			}
-		}
-	}
+        int saved = PlayerPrefs.GetInt("Language",-1);
+        showLanguageOptions = ChooseAgain || saved < 0 || saved >= languages.Count;
+        ChooseAgain = false;
+        langIndex = showLanguageOptions ? 0 : saved;
+        if (saved >= 0 && saved < languages.Count) langIndex = saved;
+        if (languages.Count == 0) { showLanguageOptions=false; PlayerPrefs.SetInt("Language",0); }
+        queued = !showLanguageOptions;
+    }
 
-	public void StartNewGame()
-	{
-		if (PlayerPrefs.GetString("Chapter").ToLower().Contains("ending"))
-		{
-			MonoBehaviour.print("Current Ending: " + PlayerPrefs.GetString("Chapter"));
-			PlayerPrefs.SetString("CH3_ENDING", PlayerPrefs.GetString("Chapter"));
-		}
-		PlayerPrefs.SetString("Chapter", startingChapter);
-		StartCoroutine(GoToLoading("Loading"));
-	}
+    void Start()
+    {
+        if (antiCheat && !GameObject.FindWithTag("AntiCheat"))
+            DontDestroyOnLoad(((Transform)Instantiate(antiCheat,transform.position,transform.rotation)).gameObject);
+    }
 
-	public void ContinueGame()
-	{
-		StartCoroutine(GoToLoading("Loading"));
-	}
+    void Update()
+    {
+        if (loading || ApocalypseLAN.Duo.PanelActive || Input.GetKeyDown(KeyCode.Joystick1Button6)
+            || Input.GetKeyDown(KeyCode.F8)) return;
+        if (queued) { StartNewGame(); return; }
+        if (!showLanguageOptions) return;
+        float axis = ApocalypseLAN.PartidaLAN.MenuAxis(false);
+        if (Mathf.Abs(axis) < .5f) repeat = 0;
+        else if (Time.unscaledTime >= repeat) {
+            langIndex=(langIndex+languages.Count+(axis<0?1:-1))%languages.Count;
+            repeat=Time.unscaledTime+.26f;
+        }
+        if (Input.GetButtonDown("Submit") || Input.GetKeyDown(KeyCode.Joystick1Button7))
+            SetLanguage(langIndex);
+        else if (Input.GetButtonDown("Cancel")) {
+            if (PlayerPrefs.HasKey("Language")) SetLanguage(langIndex);
+            else QuitGame();
+        }
+    }
 
-	public void LoadChapter(string chapter)
-	{
-		PlayerPrefs.SetString("Chapter", chapter);
-		StartCoroutine(GoToLoading("Loading"));
-	}
+    public void StartNewGame()
+    {
+        if (loading) return;
+        loading = true;
+        queued = showLanguageOptions = false;
+        PlayerPrefs.SetString("Chapter","DEMOLEVEL");
+        SceneManager.LoadSceneAsync("Loading");
+    }
+    // Existing serialized buttons may still refer to these entry points.
+    public void ContinueGame(){ StartNewGame(); }
+    public void LoadChapter(string chapter){ StartNewGame(); }
+    public void LoadCredits(){ StartNewGame(); }
+    public void LanguageOptions(){ if (!loading) { queued=false; showLanguageOptions=true; } }
+    public void SetLanguage(int id)
+    {
+        if (id < 0 || id >= languages.Count || loading) return;
+        PlayerPrefs.SetInt("Language", id);
+        langIndex=id;
+        showLanguageOptions=false;
+        queued=true; // Never launch the next scene from OnGUI.
+    }
+    public void QuitGame(){ Application.Quit(); }
 
-	public void LoadCredits()
-	{
-		StartCoroutine(GoToLoading("Credits"));
-	}
-
-	public void LanguageOptions()
-	{
-		MenuItems.SetActive(false);
-		showLanguageOptions = true;
-	}
-
-	public void SetLanguage(int id)
-	{
-		PlayerPrefs.SetInt("Language", id);
-	}
-
-	private IEnumerator GoToLoading(string sceneName)
-	{
-		MenuItems.SetActive(false);
-		fadeMusic = true;
-		if (fadeScreen != null)
-		{
-			fadeScreen.fadein = true;
-		}
-		yield return new WaitForSeconds(4f);
-		SceneManager.LoadScene(sceneName);
-	}
-
-	public void QuitGame()
-	{
-		Application.Quit();
-	}
-
-	private void OnGUI()
-	{
-		if (!showLanguageOptions)
-		{
-			return;
-		}
-		GUI.skin = guiSkin;
-		int num = Screen.height / 15;
-		for (int i = 0; i < languages.Count; i++)
-		{
-			if ((langConfirm && i==langIndex)||GUI.Button(new Rect(0f, Screen.height - num * languages.Count + i * num - num, Screen.width, num), "<size=" + (float)num / 1.5f + ">" + (i==langIndex?">  ":"") + languages[i].name + "</size>"))
-			{
-				showLanguageOptions = false;
-				PlayerPrefs.SetInt("Language", i);
-				if (firstTime)
-				{
-					zeoworksMessage.SetActive(true);
-				}
-				else
-				{
-					MenuItems.SetActive(true);
-				}
-				languageButton.sprite = languages[i].icon;
-			}
-		}
-	}
+    void OnGUI()
+    {
+        if (ApocalypseLAN.Duo.PanelActive) return;
+        if (loading || queued) {
+            GUI.Box(new Rect(Screen.width/2-110,Screen.height/2-19,220,38),
+                    langIndex==1?"Cargando...":"Loading...");
+            return;
+        }
+        if (!showLanguageOptions) return;
+        if (guiSkin) GUI.skin=guiSkin;
+        int height = Screen.height / 15;
+        for (int i=0; i<languages.Count; i++) {
+            if (GUI.Button(new Rect(0,Screen.height-height*(languages.Count-i+1),Screen.width,height),
+                    "<size="+(int)(height/1.5f)+">"+(i==langIndex?">  ":"")+languages[i].name+"</size>")) {
+                SetLanguage(i);
+                return;
+            }
+        }
+        DS3Hints.Row(new Rect(0,Screen.height-height,Screen.width,height),"Dpad:Language|Cross:Play",16);
+    }
 }

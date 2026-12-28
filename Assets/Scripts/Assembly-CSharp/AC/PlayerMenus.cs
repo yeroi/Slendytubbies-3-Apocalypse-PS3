@@ -438,7 +438,10 @@ namespace AC
 				}
 				try
 				{
-					if (!Input.GetButtonDown(menu.toggleKey))
+					// Apocalypse has one controller-friendly pause menu. Do not toggle a
+                    // second mouse-only Adventure Creator menu with the same Start press.
+                    if (menu.toggleKey=="Menu" && ApocalypseLAN.PartidaLAN.HasPause) return;
+                    if (!Input.GetButtonDown(menu.toggleKey))
 					{
 						return;
 					}

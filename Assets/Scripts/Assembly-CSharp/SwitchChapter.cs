@@ -68,6 +68,13 @@ public class SwitchChapter : MonoBehaviour
 			UnityEngine.Object.Destroy(GameObject.Find("PersistentEngine"));
 		}
 		chapterName = PlayerPrefs.GetString("Chapter");
+        // These maps are in Build Settings but absent from the legacy chapter table.
+        if (chapterName == "DEMOLEVEL" || chapterName == "egg") {
+            isContinue = true;
+            if (anyKeyText) anyKeyText.enabled = false;
+            if (autosavingButton) autosavingButton.SetActive(false);
+            return;
+        }
 		for (int i = 0; i < chapters.Count; i++)
 		{
 			if (!(chapters[i].sceneName == chapterName))
@@ -109,7 +116,12 @@ public class SwitchChapter : MonoBehaviour
 
 	private IEnumerator Start()
 	{
-		yield return new WaitForSeconds(7f);
+		if (isContinue && (chapterName=="DEMOLEVEL" || chapterName=="egg")) {
+            yield return null; // let PersistentEngine and You finish destruction
+            yield return SceneManager.LoadSceneAsync(chapterName);
+            yield break;
+        }
+        yield return new WaitForSeconds(7f);
 		if (!isEnding)
 		{
 			anyKeyText.enabled = true;
@@ -117,7 +129,13 @@ public class SwitchChapter : MonoBehaviour
 		canContinue = true;
 	}
 
-	private void Update()
+	private void OnGUI()
+    {
+        if (isContinue && (chapterName=="DEMOLEVEL" || chapterName=="egg"))
+            GUI.Box(new Rect(Screen.width/2-110,Screen.height/2-19,220,38),
+                    PlayerPrefs.GetInt("Language")==1?"Cargando...":"Loading...");
+    }
+    private void Update()
 	{
 		if (canContinue && !isContinue)
 		{

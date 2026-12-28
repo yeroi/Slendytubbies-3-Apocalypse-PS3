@@ -38,7 +38,7 @@ public class MouseLook : MonoBehaviour
 
 	private void Update()
 	{
-		if (Time.timeScale != 0f)
+		if (!ApocalypseLAN.PartidaLAN.InputBlocked && Time.timeScale != 0f)
 		{
 			if (axes == RotationAxes.MouseXAndY)
 			{

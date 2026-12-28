@@ -31,7 +31,7 @@ public class playerFPS : MonoBehaviour
 
 	private void LateUpdate()
 	{
-		if (KickStarter.player.isCutscene())
+		if (ApocalypseLAN.PartidaLAN.InputBlocked || KickStarter.player.isCutscene())
 		{
 			return;
 		}

@@ -67,12 +67,18 @@ namespace ApocalypseLAN {
         public static List<string> Direcciones() {
             var lista=new List<string>();
             try {
+#if UNITY_PS3 && !UNITY_EDITOR
+                IPAddress local;
+                if(IPAddress.TryParse(UnityEngine.Network.player.ipAddress,out local) && Privada(local) && !IPAddress.IsLoopback(local))
+                    lista.Add(local.ToString());
+#else
                 foreach(var n in NetworkInterface.GetAllNetworkInterfaces()) {
                     if(n.OperationalStatus!=OperationalStatus.Up) continue;
                     foreach(var u in n.GetIPProperties().UnicastAddresses)
                         if(Privada(u.Address) && !IPAddress.IsLoopback(u.Address) && !lista.Contains(u.Address.ToString()))
                             lista.Add(u.Address.ToString());
                 }
+#endif
             } catch (Exception) { }
             lista.Add("127.0.0.1");
             return lista;

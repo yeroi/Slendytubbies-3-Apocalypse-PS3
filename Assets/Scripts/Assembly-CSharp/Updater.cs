@@ -18,35 +18,16 @@ public class Updater : MonoBehaviour
 
 	public GameObject updateNowObj;
 
-	public void Start()
-	{
-		checking = true;
-		StartCoroutine(CheckForUpdate());
-		versionText.text = string.Empty + currentVersion;
-	}
+    // This build always includes the playable demo. No remote purchase prompt.
+    public void Awake()
+    {
+        checking=false;
+        if (updateNowObj) updateNowObj.SetActive(false);
+        if (versionText) versionText.text=currentVersion;
+    }
 
-	private IEnumerator CheckForUpdate()
-	{
-		checking = true;
-		WWW www = new WWW("https://www.dropbox.com/s/s72tx7oitzu0ikq/s3ch4?dl=1");
-		yield return www;
-		versions = www.text.Split(":"[0]);
-		if (versions.Length > versionID)
-		{
-			if (versions[versionID] == currentVersion)
-			{
-				isUpdated = true;
-			}
-			else
-			{
-				updateNowObj.SetActive(true);
-			}
-		}
-		checking = false;
-	}
-
-	public void UpdateNow()
-	{
-		Application.OpenURL("http://zeoworks.com/games/Slendytubbies3C4.html");
-	}
+    public void UpdateNow()
+    {
+        if (updateNowObj) updateNowObj.SetActive(false);
+    }
 }
