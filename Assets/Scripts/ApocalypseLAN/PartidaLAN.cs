@@ -34,7 +34,7 @@ namespace ApocalypseLAN {
         bool oldCursor;
         CursorLockMode oldLock;
         public static bool HasPause {get{return instancia && instancia.escena>=2;}}
-        public static bool InputBlocked { get {return Duo.PanelActive || (instancia && instancia.paused);} }
+        public static bool InputBlocked { get {return PadPointer.Active || Duo.PanelActive || (instancia && instancia.paused);} }
         public static float MenuAxis(bool horizontal){
             float d=Input.GetAxisRaw(horizontal?"PadDpadX":"PadDpadY");
             return Mathf.Abs(d)>.5f?d:Input.GetAxisRaw(horizontal?"Horizontal":"Vertical");
@@ -65,7 +65,7 @@ namespace ApocalypseLAN {
             }else Application.Quit();
         }
         void PauseKeys(){
-            if(duo.open || Input.GetKeyDown(KeyCode.Joystick1Button6) || Input.GetKeyDown(KeyCode.F8))return;
+            if(PadPointer.Active || duo.open || Input.GetKeyDown(KeyCode.Joystick1Button6) || Input.GetKeyDown(KeyCode.F8))return;
             if(Input.GetButtonDown("Menu")) {Pause(!paused);return;}
             if(!paused)return;
             if(Input.GetButtonDown("Cancel")){Pause(false);return;}
