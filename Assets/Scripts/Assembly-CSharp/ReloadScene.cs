@@ -4,7 +4,7 @@ public class ReloadScene : MonoBehaviour
 {
 	private void OnGUI()
 	{
-		if (GUILayout.Button("Reload"))
+		if (PadPointer.LayoutButton("Reload"))
 		{
 			Reload();
 		}

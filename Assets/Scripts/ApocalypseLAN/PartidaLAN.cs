@@ -1,4 +1,4 @@
-﻿using System.Collections.Generic;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -83,9 +83,9 @@ namespace ApocalypseLAN {
             bool es=PlayerPrefs.GetInt("Language")==1;
             GUI.Box(new Rect(x-12,y-12,344,248),es?"Pausa":"Paused");
             int hit=-1;
-            if(GUI.Button(new Rect(x,y+24,320,42),(choice==0?">   ":"")+(es?"Continuar":"Resume")))hit=0;
-            if(GUI.Button(new Rect(x,y+74,320,42),(choice==1?">   ":"")+(es?"Volver al idioma":"Return to language selection")))hit=1;
-            if(GUI.Button(new Rect(x,y+124,320,42),(choice==2?">   ":"")+(es?"Salir del juego":"Quit game")))hit=2;
+            if(PadPointer.Button(new Rect(x,y+24,320,42),(choice==0?">   ":"")+(es?"Continuar":"Resume")))hit=0;
+            if(PadPointer.Button(new Rect(x,y+74,320,42),(choice==1?">   ":"")+(es?"Volver al idioma":"Return to language selection")))hit=1;
+            if(PadPointer.Button(new Rect(x,y+124,320,42),(choice==2?">   ":"")+(es?"Salir del juego":"Quit game")))hit=2;
             DS3Hints.Row(new Rect(x,y+182,320,32),es?"Dpad:Mover|Cross:Elegir|Circle:Volver":"Dpad:Move|Cross:Select|Circle:Back",15);
             if(hit>=0)ChoosePause(hit);
         }

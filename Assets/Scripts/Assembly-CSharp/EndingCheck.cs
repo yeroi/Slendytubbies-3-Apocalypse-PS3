@@ -24,7 +24,7 @@ public class EndingCheck : MonoBehaviour
 		GUILayout.Label("Current Chapter: " + PlayerPrefs.GetString("Chapter"));
 		GUILayout.Label("Current Chapter: " + PlayerPrefs.GetString("CH3_ENDING"));
 		changeChapter = GUILayout.TextField(changeChapter);
-		if (GUILayout.Button("Change Now"))
+		if (PadPointer.LayoutButton("Change Now"))
 		{
 			changeNow = true;
 		}
