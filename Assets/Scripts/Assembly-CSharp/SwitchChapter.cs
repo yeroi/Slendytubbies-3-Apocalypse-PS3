@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using CodeStage.AntiCheat.ObscuredTypes;
@@ -71,7 +71,7 @@ public class SwitchChapter : MonoBehaviour
         // These maps are in Build Settings but absent from the legacy chapter table.
         if (chapterName == "DEMOLEVEL" || chapterName == "egg") {
             isContinue = true;
-            if (anyKeyText) anyKeyText.enabled = false;
+            if (anyKeyText) if (anyKeyText) anyKeyText.enabled = false;
             if (autosavingButton) autosavingButton.SetActive(false);
             return;
         }
@@ -118,13 +118,14 @@ public class SwitchChapter : MonoBehaviour
 	{
 		if (isContinue && (chapterName=="DEMOLEVEL" || chapterName=="egg")) {
             yield return null; // let PersistentEngine and You finish destruction
-            yield return SceneManager.LoadSceneAsync(chapterName);
+            while (ApocalypseTransition.Busy) yield return null;
+            ApocalypseTransition.Load(chapterName);
             yield break;
         }
-        yield return new WaitForSeconds(7f);
+        yield return new WaitForSecondsRealtime(7f);
 		if (!isEnding)
 		{
-			anyKeyText.enabled = true;
+			if (anyKeyText) anyKeyText.enabled = true;
 		}
 		canContinue = true;
 	}
@@ -155,16 +156,16 @@ public class SwitchChapter : MonoBehaviour
 	{
 		if (!isEnding)
 		{
-			anyKeyText.enabled = false;
+			if (anyKeyText) anyKeyText.enabled = false;
 		}
-		fadeScreen.fadein = true;
-		yield return new WaitForSeconds(5f);
+		if (fadeScreen) fadeScreen.FadeIn();
+		yield return new WaitForSecondsRealtime(5f);
 		if (!isEnding)
 		{
-			SceneManager.LoadScene(chapterName);
+			ApocalypseTransition.Load(chapterName);
 			yield break;
 		}
 		PlayerPrefs.SetString("Chapter", "Chapter 3_1");
-		SceneManager.LoadScene("Credits");
+		ApocalypseTransition.Load("Credits");
 	}
 }

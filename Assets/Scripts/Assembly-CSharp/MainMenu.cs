@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -73,7 +73,18 @@ public class MainMenu : MonoBehaviour
     {
         if (loading || ApocalypseLAN.Duo.PanelActive || Input.GetKeyDown(KeyCode.Joystick1Button6)
             || Input.GetKeyDown(KeyCode.F8)) return;
-        if (queued) { StartNewGame(); return; }
+        if (queued) {
+            queued=false;
+            if (MenuItems) MenuItems.SetActive(true);
+            return;
+        }
+        // Triggers also submit the focused menu button when the virtual cursor is off.
+        if (!PadPointer.Active && PadPointer.TriggerDown()) {
+            var es=UnityEngine.EventSystems.EventSystem.current;
+            if (es && es.currentSelectedGameObject)
+                UnityEngine.EventSystems.ExecuteEvents.Execute(es.currentSelectedGameObject,
+                    new UnityEngine.EventSystems.BaseEventData(es),UnityEngine.EventSystems.ExecuteEvents.submitHandler);
+        }
         if (!showLanguageOptions) return;
         float axis = ApocalypseLAN.PartidaLAN.MenuAxis(false);
         if (Mathf.Abs(axis) < .5f) repeat = 0;
@@ -95,13 +106,17 @@ public class MainMenu : MonoBehaviour
         loading = true;
         queued = showLanguageOptions = false;
         PlayerPrefs.SetString("Chapter","DEMOLEVEL");
-        SceneManager.LoadSceneAsync("Loading");
+        if (MenuItems) MenuItems.SetActive(false);
+        ApocalypseTransition.Load("Loading");
     }
     // Existing serialized buttons may still refer to these entry points.
     public void ContinueGame(){ StartNewGame(); }
     public void LoadChapter(string chapter){ StartNewGame(); }
     public void LoadCredits(){ StartNewGame(); }
-    public void LanguageOptions(){ if (!loading) { queued=false; showLanguageOptions=true; } }
+    public void LanguageOptions(){ if (!loading) {
+        queued=false; showLanguageOptions=true;
+        if (MenuItems) MenuItems.SetActive(false);
+    } }
     public void SetLanguage(int id)
     {
         if (id < 0 || id >= languages.Count || loading) return;
@@ -124,7 +139,7 @@ public class MainMenu : MonoBehaviour
         if (guiSkin) GUI.skin=guiSkin;
         int height = Screen.height / 15;
         for (int i=0; i<languages.Count; i++) {
-            if (GUI.Button(new Rect(0,Screen.height-height*(languages.Count-i+1),Screen.width,height),
+            if (PadPointer.Button(new Rect(0,Screen.height-height*(languages.Count-i+1),Screen.width,height),
                     "<size="+(int)(height/1.5f)+">"+(i==langIndex?">  ":"")+languages[i].name+"</size>")) {
                 SetLanguage(i);
                 return;
